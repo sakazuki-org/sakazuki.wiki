@@ -1,2 +1,2 @@
 
-[SakeModel]
+[a](SakeModel)
