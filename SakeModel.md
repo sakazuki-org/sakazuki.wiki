@@ -11,7 +11,7 @@
 | 写真               | photo            | binary        |                                                                              |
 | 瓶詰め年月         | bindume_date     | datetime      |                                                                              |
 | BY                 | brew_year        | datetime      | 西暦で。byが予約語だったら別の名前を考える                                   |
-| 作られた都道府県   | todouhuken       | string        | 将来的に、蔵名から自動で出したい                                             |
+| 作られた都道府県   | todofuken        | string        | 将来的に、蔵名から自動で出したい                                             |
 | 味                 | taste_value      |               | 0~10（味が淡い〜味が濃い）の数値で表す                                       |
 | 香り               | aroma_value      | integer       | 0~10（香りが低い〜香りが高い）の数値で表す。                                 |
 | 日本酒度           | nihonshudo       | integer       |
@@ -25,7 +25,7 @@
 | 特定名称           | tokutei_meisho   | integer(enum) | なし、本醸造、吟醸、大吟醸、純米、純米吟醸、純米大吟醸、特別本醸造、特別純米 |
 | 原料米             | genryoumai       | string        |
 | 掛け米             | kakemai          | string        |
-| 酵母               | koubo            | string        |
+| 酵母               | kobo             | string        |
 | アルコール度       | alcohol          | float         |
 | アミノ酸度         | aminosando       | float         |
 | 酒の貯蔵を示す言葉 | season           | string        | 新酒、ひやおろし、古酒                                                       |
