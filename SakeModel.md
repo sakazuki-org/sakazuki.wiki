@@ -23,7 +23,7 @@
 | 濁り               | nigori           | string        | なし、おりがらみ、うす濁り、にごり、どぶろく　くらいを表現する               |
 | 発泡               | awa              | string        | なし、弱炭酸、強炭酸                                                         |
 | 特定名称           | tokutei_meisho   | integer(enum) | なし、本醸造、吟醸、大吟醸、純米、純米吟醸、純米大吟醸、特別本醸造、特別純米 |
-| 原料米             | genryoumai       | string        |
+| 原料米             | genryomai        | string        |
 | 掛け米             | kakemai          | string        |
 | 酵母               | kobo             | string        |
 | アルコール度       | alcohol          | float         |
