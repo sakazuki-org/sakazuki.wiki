@@ -1,4 +1,4 @@
-### Bootstrapのカスタマイズカラー
+## Bootstrapのカスタマイズカラー
 
 | 色 | bootstrap名 | RGB | HSV | 備考 |
 | --- | --- | --- | --- | --- |
