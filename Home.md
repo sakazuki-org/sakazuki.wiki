@@ -13,4 +13,4 @@
 - [酒モデル](SakeModel)
 - [ユーザグループと権限](UserGroup)
 - [初回設定手順](InitialSetting)
-- [デザイン](Color)
+- [デザイン](Design)
