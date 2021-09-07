@@ -1,3 +1,5 @@
+主にBootstrapのカスタマイズを述べるページ
+
 ## Bootstrapのカスタマイズカラー
 
 | 色 | bootstrap名 | RGB | HSV | 備考 |
@@ -13,3 +15,15 @@
 | ![#f8f9fa](https://via.placeholder.com/15/f8f9fa/000000?text=+) | white | `#f8f9fa` | | Bootstrapのgray-100 |
 
 ![image](https://user-images.githubusercontent.com/849256/130808638-00bc1505-c0be-4995-9c34-651a8d132184.png)
+
+## 見出しサイズ
+
+| タグ | 設定 | デフォルト |
+| --- | --- | --- |
+| h1 | | 1000 = 400 x 2.5 |
+| h2 | | 800 = 400 x 2 |
+| h3 | | 700 = 400 x 1.75 |
+| h4 | | 600 = 400 x 1.5 |
+| h5 | | 500 = 400 x 1.25 |
+| h6 | | 400 = 400 x 1 |
+
