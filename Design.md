@@ -3,9 +3,9 @@
 
 ## 色合い
 
-- ![#b7282e](https://via.placeholder.com/15/b7282e/000000?text=+) アクセントカラー茜色
-- ![#19448e](https://via.placeholder.com/15/19448e/000000?text=+) プライマリカラー瑠璃紺
-- ![#d9e7ff](https://via.placeholder.com/15/d9e7ff/000000?text=+) ベースカラー瑠璃紺を薄めたやつ
+- ![#b7282e](https://via.placeholder.com/15/b7282e/000000?text=+) アクセントカラー 茜色 #b7282e
+- ![#19448e](https://via.placeholder.com/15/19448e/000000?text=+) プライマリカラー 瑠璃紺 #19448e
+- ![#d9e7ff](https://via.placeholder.com/15/d9e7ff/000000?text=+) ベースカラー 瑠璃紺を薄めたやつ #d9e7ff
 
 
 ## Bootstrapのカスタマイズカラー
