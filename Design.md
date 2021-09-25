@@ -1,4 +1,12 @@
-主にBootstrapのカスタマイズを述べるページ
+デザインや色合いに関することを述べるページ。
+他にBootstrapのカスタマイズなど。
+
+## 色合い
+
+- ![#b7282e](https://via.placeholder.com/15/b7282e/000000?text=+) アクセントカラー茜色
+- ![#19448e](https://via.placeholder.com/15/19448e/000000?text=+) プライマリカラー瑠璃紺
+- ![#d9e7ff](https://via.placeholder.com/15/d9e7ff/000000?text=+) ベースカラー瑠璃紺を薄めたやつ
+
 
 ## Bootstrapのカスタマイズカラー
 
