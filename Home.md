@@ -17,10 +17,15 @@
 
 ## Reference
 
+- Ruby
 - Rails
   - [Rails ガイド](https://railsguides.jp/)
   - [GitHub]()
   - [API Documentation](https://api.rubyonrails.org/)
+- Rubocop
+  - [Cop Documentation](https://docs.rubocop.org/rubocop/cops_bundler.html)
+  - [Rails Cops](https://docs.rubocop.org/rubocop-rails/cops_rails.html)
+  - [RSpec Cops](https://docs.rubocop.org/rubocop-rspec/cops_rspec.html)
 - Webpacker
   - [v5 docs](https://github.com/rails/webpacker/tree/5-x-stable/docs)
   - [GitHub](https://github.com/rails/webpacker)
