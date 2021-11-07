@@ -14,3 +14,26 @@
 - [ユーザグループと権限](UserGroup)
 - [初回設定手順](InitialSetting)
 - [デザイン](Design)
+
+## Reference
+
+- Rails
+  - [Rails ガイド](https://railsguides.jp/)
+  - [GitHub]()
+  - [API Documentation](https://api.rubyonrails.org/)
+- Webpacker
+  - [v5 docs](https://github.com/rails/webpacker/tree/5-x-stable/docs)
+  - [GitHub](https://github.com/rails/webpacker)
+- Yarn
+  - [Document](https://classic.yarnpkg.com/en/docs)
+- PostgreSQL
+- Elasticsearch
+- HTML
+  - [MDN Web Docs](https://developer.mozilla.org/ja/)
+- Bootstrap
+  - [Document](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
+  - [GitHub](https://github.com/twbs/bootstrap)
+  - [Cheatsheet](https://getbootstrap.jp/docs/5.0/examples/cheatsheet/)
+- Bootstrap Icons
+  - [Document](https://icons.getbootstrap.com/)
+  - [GitHub](https://github.com/twbs/icons)
