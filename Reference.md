@@ -1,4 +1,5 @@
 - Ruby
+  - [Ruby Gems](https://rubygems.org/)
 - Rails
   - [Rails ガイド](https://railsguides.jp/)
   - [GitHub]()
@@ -12,6 +13,7 @@
   - [GitHub](https://github.com/rails/webpacker)
 - Yarn
   - [Document](https://classic.yarnpkg.com/en/docs)
+  - [NPM](https://www.npmjs.com/)
 - PostgreSQL
 - Elasticsearch
 - HTML
