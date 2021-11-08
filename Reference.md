@@ -23,3 +23,5 @@
 - Bootstrap Icons
   - [Document](https://icons.getbootstrap.com/)
   - [GitHub](https://github.com/twbs/icons)
+- robots.txt
+  - [Document](https://www.robotstxt.org/robotstxt.html)
