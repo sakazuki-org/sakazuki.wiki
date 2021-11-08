@@ -25,3 +25,4 @@
   - [GitHub](https://github.com/twbs/icons)
 - robots.txt
   - [Document](https://www.robotstxt.org/robotstxt.html)
+  - [Google検索](https://www.robotstxt.org/robotstxt.html)
