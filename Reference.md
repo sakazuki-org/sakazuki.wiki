@@ -34,3 +34,4 @@
   - [Document](https://docs.github.com/ja/actions)
   - [Cache](https://github.com/actions/cache)
 - ESLint
+- Prettier
