@@ -14,6 +14,8 @@
 - Yarn
   - [Document](https://classic.yarnpkg.com/en/docs)
   - [NPM](https://www.npmjs.com/)
+- JavaScript
+- TypeScript
 - PostgreSQL
 - Elasticsearch
 - HTML
@@ -31,3 +33,4 @@
 - GitHub Actions
   - [Document](https://docs.github.com/ja/actions)
   - [Cache](https://github.com/actions/cache)
+- ESLint
