@@ -28,3 +28,5 @@
 - robots.txt
   - [Document](https://www.robotstxt.org/robotstxt.html)
   - [Google検索](https://www.robotstxt.org/robotstxt.html)
+- GitHub Actions
+  - [Document](https://docs.github.com/ja/actions)
