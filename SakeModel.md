@@ -37,5 +37,5 @@
 | 備考               | note             | text          | 魚料理に合いそうとか                                                         |
 | 瓶の状況           | bottle_state     | integer       | 未開封、開封済み、無くなった                                                 |
 | 価格               | price            | integer       | 未開封、開封済み、無くなった                                                 |
-
-
+| 開けた日           | opened_at        | datetime      |                                                                            |
+| 飲みきった日        | emptied_at      | datetime      |                                                                            |
