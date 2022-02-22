@@ -8,6 +8,8 @@
   - [Cop Documentation](https://docs.rubocop.org/rubocop/cops_bundler.html)
   - [Rails Cops](https://docs.rubocop.org/rubocop-rails/cops_rails.html)
   - [RSpec Cops](https://docs.rubocop.org/rubocop-rspec/cops_rspec.html)
+- YARD
+  - [Type Parser](https://yardoc.org/types.html)
 - Webpacker
   - [v5 docs](https://github.com/rails/webpacker/tree/5-x-stable/docs)
   - [GitHub](https://github.com/rails/webpacker)
