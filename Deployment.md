@@ -1,10 +1,10 @@
 ## How to deploy to fly.io
 
-### Install flyctl
+### Install flyctl(初回のみ)
 
 https://fly.io/docs/hands-on/install-flyctl/
 
-### setting credentials
+### setting credentials(初回のみ)
 
 画像をアップロードするためのCloudinary、
 ユーザー認証の際に使うメーラーを、credentialsを使って設定する。
@@ -46,8 +46,8 @@ $ fly deploy --dockerfile fly.Dockerfile
 ```
 
 ------
-古い情報
-## How to deploy to Heroku
+
+## How to deploy to Heroku (old ver)
 
 SAKAZUKI の Production 環境は Heroku を対象にしている。
 このとき SAKAZUKI は画像を Cloudinary にアップロードする。
