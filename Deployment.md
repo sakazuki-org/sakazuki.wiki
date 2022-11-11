@@ -6,8 +6,7 @@ https://fly.io/docs/hands-on/install-flyctl/
 
 ### setting credentials(初回のみ)
 
-画像をアップロードするためのCloudinary、
-ユーザー認証の際に使うメーラーを、credentialsを使って設定する。
+1. 画像をアップロードするためのCloudinary、ユーザー認証の際に使うメーラーを、credentialsを使って設定する。
 
 ```console
 $ rm config/credentials/production.yml.enc config/credentials/production.key  # デフォルトの設定の削除
@@ -31,7 +30,7 @@ cloudinary:
   static_file_support: false
 ```
 
-- Credentials の Key を fly に登録する
+2. Credentials の Key を fly に登録する
 
 ```console
 $ fly secrets set RAILS_MASTER_KEY=$(cat config/credentials/production.key)
