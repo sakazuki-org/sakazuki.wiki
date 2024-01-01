@@ -18,3 +18,4 @@
 ## Reference
 
 - [参考リスト](Reference)
+- [Cloudinaryをローカルで試す](LocalCloudinary)
