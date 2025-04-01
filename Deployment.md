@@ -47,7 +47,7 @@ $ fly secrets set RAILS_MASTER_KEY=$(cat config/credentials/production.key)
 ### deploy
 
 ```console
-$ fly deploy --dockerfile fly.Dockerfile
+$ fly deploy --dockerfile fly.Dockerfile -build-arg RUBY_VERSION="$(cat .ruby-version)"
 ...
 ```
 
