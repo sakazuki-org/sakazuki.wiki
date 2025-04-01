@@ -16,18 +16,25 @@ $ bundle exec rails credentials:edit --environment production
 
 ```yaml
 # config/credentials/production.yml.encの設定例
+
+# email configuration to reset password by email
 mail:
   smtp: "smtp.gmail.com"
   domain: "gmail.com"
   port: 587
   user_name: "[YOUR MAIL ADDRESS]@gmail.com"
   password: "[YOUR MAIL PASSWORD]"
+
+# cloudinary configuration to save image
 cloudinary:
   cloud_name: [YOUR CLOUD NAME]
   api_key: [YOUR API KEY]
   api_secret: [YOUR API SECRET]
   enhance_image_tag: true
   static_file_support: false
+
+# Used as the base secret for all MessageVerifiers in Rails, including the one protecting cookies.
+secret_key_base: [Rails_secret_key_base_XXXXXXXXXXXXXXXXXXXXXXXXXXXX]
 ```
 
 2. Credentials の Key を fly に登録する
